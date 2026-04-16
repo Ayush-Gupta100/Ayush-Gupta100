@@ -94,14 +94,6 @@
 
 ---
 
-## 📫 Connect With Me
-
-* 💼 LinkedIn: (Add your link)
-* 📧 Email: (Add your email)
-* 🌐 Portfolio: (Optional)
-
----
-
 ## ⚡ Fun Fact
 
 > I enjoy debugging complex ML problems more than writing simple code 😄
